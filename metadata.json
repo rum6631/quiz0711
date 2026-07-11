@@ -1,0 +1,6 @@
+{
+  "name": "태양계 탐험 RPG 퀴즈",
+  "description": "초등학교 5학년 과학 '태양계와 별' 단원을 바탕으로 한 재미있는 RPG 스타일의 캐릭터 진화 태양계 퀴즈 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
